@@ -6,7 +6,7 @@
 
 ```bash
 npm install
-npm run dev          # 大厅 http://localhost:5173/，游戏页 /minesweeper/ /sonar-maze/
+npm run dev          # 大厅 http://localhost:5173/，各游戏路径见下方列表
 ```
 
 ## 构建
@@ -27,9 +27,10 @@ npm run build   # 多页构建，产物在 dist/
 ## 部署
 
 Cloudflare Pages：构建命令 `npm run build`，输出目录 `dist`。
-线上地址：https://web-games-c0n.pages.dev/
+[打开游戏大厅](https://web-games-c0n.pages.dev/)
 
 ## 已有游戏
 
-- 💣 扫雷（`/minesweeper/`）：初级 9×9 / 中级 16×16 / 高级 16×30；首次点击必不踩雷；支持右键标记、手机触屏标记模式、点击数字快速展开（chord）
-- 🦇 声呐迷宫（`/sonar-maze/`）：黑暗迷宫 + 声呐探路；三档难度；"听声者"会被声呐惊动并追击；金币收集与最高分
+- 💣 [扫雷](https://web-games-c0n.pages.dev/minesweeper/)（`/minesweeper/`）：初级 9×9 / 中级 16×16 / 高级 16×30；首次点击必不踩雷；支持右键标记、手机触屏标记模式、点击数字快速展开（chord）
+- 🦇 [声呐迷宫](https://web-games-c0n.pages.dev/sonar-maze/)（`/sonar-maze/`）：黑暗迷宫 + 声呐探路；三档难度；"听声者"会被声呐惊动并追击；金币收集与最高分
+- 🌶️ [深夜厨房保卫战](https://web-games-c0n.pages.dev/kitchen-defense/)（`/kitchen-defense/`）：在敌人来袭的路线上建造和升级辣椒、西瓜、咖啡等防御塔，守住冰箱不被虫鼠搬空。
